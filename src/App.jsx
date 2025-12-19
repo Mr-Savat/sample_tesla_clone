@@ -1,7 +1,10 @@
+import Home from "./pages/Home"
 function App() {
   return (
-    <div className='text-red-700'>Hello</div>
-  )
+    <div>
+      <Home/>
+    </div>
+  );
 }
 
-export default App
+export default App;
